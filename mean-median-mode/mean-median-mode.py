@@ -9,40 +9,40 @@ def mean_median_mode(x: list) -> dict:
     pass
 
     #1
-    # n = len(x)
+    n = len(x)
 
-    # x.sort()
-    # count = Counter(x)
-    # sorted_count = sorted(count.items(), key = lambda x: x[1], reverse = True )
+    x.sort()
+    count = Counter(x)
+    sorted_count = sorted(count.items(), key = lambda x: x[1], reverse = True )
     
-    # MMM = {}
-    # MMM['mean'] = sum(x)/n
-
-    
-    
-    # if n % 2 == 0:
-    #     MMM['median'] = (x[(n-1)//2] + x[(n-1)//2 + 1])/2
-    # else:
-    #     MMM['median'] = x[n//2]
+    MMM = {}
+    MMM['mean'] = sum(x)/n
 
     
-    # print(sorted_count)
-    # MMM['mode'] = sorted_count[0][0]
     
-    # return(MMM)
+    if n % 2 == 0:
+        MMM['median'] = (x[(n-1)//2] + x[(n-1)//2 + 1])/2
+    else:
+        MMM['median'] = x[n//2]
+
+    
+    print(sorted_count)
+    MMM['mode'] = sorted_count[0][0]
+    
+    return(MMM)
 
     #2
-    x = np.array(x)
+    # x = np.array(x)
 
-    values, count = np.unique(x, return_counts = True)
+    # values, count = np.unique(x, return_counts = True)
 
-    mode  = values[np.argmax(count)]
+    # mode  = values[np.argmax(count)]
 
-    MMM = {
-        'mean' : np.mean(x),
-        'median': np.median(x),
-        'mode' : mode
-    }
-    return MMM
+    # MMM = {
+    #     'mean' : np.mean(x),
+    #     'median': np.median(x),
+    #     'mode' : mode
+    # }
+    # return MMM
 
     
