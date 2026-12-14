@@ -6,16 +6,16 @@ def dot_product(x: list, y: list) -> float:
     """
     # Write code here
     pass
-    # dot = 0
-    # if x == [] or y == []:
-    #     return 
-    # for i, j in zip(x, y):
-    #     dot += i*j
+    dot = 0
+    if x == [] or y == []:
+         return 
+    for i, j in zip(x, y):
+        dot += i*j
 
-    # return dot
+    return dot
 
     # return np.dot(x,y
-    x = np.array(x)
-    y = np.array(y)
+   # x = np.array(x)
+   # y = np.array(y)
 
-    return x.T@y
+   # return x.T@y
