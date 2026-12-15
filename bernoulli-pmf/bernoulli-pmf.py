@@ -10,7 +10,7 @@ def bernoulli_pmf_and_moments(x: list, p: float) -> dict:
     
     u = p
     var = p*(1-p)
-    pmf = np.where(x == 1, p, 1-p)
+    pmf = p**x * (1-p)**(1-x)
     
     return {"pmf":pmf, "mean":u, "variance": var}
     
