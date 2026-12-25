@@ -4,8 +4,6 @@ def bootstrap_mean(x: list, n_bootstrap: int = 1000, ci: float = 0.95, seed: int
     """
     Returns a dictionary with bootstrap_mean, lower, and upper.
     """
-    # Write code here
-    pass
     X = np.array(x)
     rng = np.random.default_rng(seed)
 
@@ -14,7 +12,7 @@ def bootstrap_mean(x: list, n_bootstrap: int = 1000, ci: float = 0.95, seed: int
     alpha = (1 - ci)/2
     
     bootstrap_sample_means = bootstrap_sample.mean(axis = 1)
-    butstrap_mean = bootstrap_sample_means.mean()
+    boot_mean = bootstrap_sample_means.mean()
 
     bootstrap_sample_means.sort()
 
@@ -31,7 +29,7 @@ def bootstrap_mean(x: list, n_bootstrap: int = 1000, ci: float = 0.95, seed: int
     lower = calcualate_quantile(bootstrap_sample_means, alpha)
     upper = calcualate_quantile(bootstrap_sample_means, (1 - alpha))
 
-    return({"bootstrap_mean" : butstrap_mean, "lower":lower, "upper":upper})
+    return({"bootstrap_mean" : boot_mean, "lower":lower, "upper":upper})
  
         
     
