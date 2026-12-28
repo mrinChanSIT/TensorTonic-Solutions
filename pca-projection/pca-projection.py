@@ -25,7 +25,7 @@ def pca_projection(X: list, k: int) -> list:
 
     X_proj = np.dot(X_c, W) # projection of the centered data onto the eigenvectors.
 
-    return X_proj
+    return X_proj.tolist()
 
     
 
