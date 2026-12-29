@@ -21,6 +21,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 
 | Problem | Description |
 |---|---|
+| [Batch Shuffling & Mini-Batch Generator](https://www.tensortonic.com/problems/batch-generator?utm_source=github&utm_medium=community&utm_campaign=solutions) | Create shuffled mini-batches from NumPy feature and target arrays with reproducible ordering and final-batch handling. |
 | [Bernoulli Probability Mass Function & Moments](https://www.tensortonic.com/problems/bernoulli-pmf?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute the Bernoulli probability mass function, expected value, and variance for a valid success probability. |
 | [Binomial Probability Mass Function](https://www.tensortonic.com/problems/binomial-pmf-cdf?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute binomial probability mass and cumulative probabilities from trial count, success probability, and outcome. |
 | [Bootstrap Mean & Confidence Interval](https://www.tensortonic.com/problems/bootstrap-mean?utm_source=github&utm_medium=community&utm_campaign=solutions) | Estimate a sample mean and confidence interval through reproducible bootstrap resampling of numeric observations. |
