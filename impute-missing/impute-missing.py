@@ -14,9 +14,8 @@ def impute_missing(X: list, strategy: str = "mean") -> np.ndarray:
         X = X[:, None]
 
     mask = np.isnan(X)
-    
+
     valid_cols = ~np.all(mask, axis=0)
-    print(valid_cols)
 
     fill_values = np.zeros(X.shape[1])
 
