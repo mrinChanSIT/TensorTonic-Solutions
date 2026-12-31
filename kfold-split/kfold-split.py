@@ -12,11 +12,15 @@ def kfold_split(N: int, k: int, shuffle: bool = True, seed: int = 0) -> list:
         indices = rng.permutation(indices)
 
     folds = np.array_split(indices, k)
-
+    # fold_size = N//k ; reminder = N % k
+    print(folds)
     result = []
     start = 0
 
     for val_idx in folds:
+        # size = fold_size + (1 if i < reminder else 0)
+        #  end = start + size
+        
         end = start + len(val_idx)
 
         train_idx = np.concatenate(
