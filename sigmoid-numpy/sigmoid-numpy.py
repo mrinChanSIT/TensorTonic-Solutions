@@ -9,6 +9,6 @@ def sigmoid(x: list | float) -> np.ndarray | float:
     pass
     X = np.asarray(x, dtype = float)
 
-    return(1 / (1 + np.exp(-X)))
+    return np.where(X >= 0, 1/(1 + np.exp(-X)), np.exp(X)/(1 + np.exp(X)))
 
     
